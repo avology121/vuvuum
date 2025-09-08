@@ -1,0 +1,559 @@
+@media screen and (max-width:1400px) {}
+
+
+@media screen and (max-width:1200px) {
+    .navigation-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        width: 100%;
+        padding: 50px;
+        background-color: black;
+        transform: translateX(-100%);
+        transition: all 0.3s linear;
+        z-index: 100;
+        color: #fff;
+        flex-direction: column;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .menuToggle .navigation-menu {
+        transform: translateX(0);
+        justify-content: flex-start;
+    }
+
+    .navigation-menu ul {
+        flex-direction: column;
+
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .close-icon {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        display: block;
+        text-align: end;
+        z-index: 55;
+        font-size: 21px;
+        height: 20px;
+        width: 20px;
+    }
+
+    html {
+        font-size: 15px;
+    }
+
+    .navigation-menu ul li a {
+        color: #fff;
+    }
+
+    .pages-link-cards {
+        width: 22%;
+        height: 350px;
+    }
+
+    .pages-link-cards a h3 {
+        padding: 5px;
+        font-size: 16px;
+        min-height: 60px;
+        place-content: center;
+    }
+    .why-us-card {
+        width: 31%;
+    }
+    .hotel-about-info {
+        padding: 0 20px;
+    }
+    .hotel-price {
+        padding: 5px 0;
+    }
+}
+
+
+@media screen and (max-width:991px) {
+    .banner {
+        height: 550px;
+    }
+
+    .section-heading {
+        font-size: 35px;
+    }
+
+    .pages-link-cards {
+        height: 350px;
+        width: 47%;
+        margin-bottom: 40px;
+    }
+
+    .py-10 {
+        padding: 60px 0;
+    }
+
+    .newsletter-wrapper h3 {
+        font-size: 21px;
+    }
+
+    .newsletter-input {
+        font-size: 15px;
+    }
+
+    .butn {
+        font-size: 15px;
+    }
+
+    .selected-hotels-cards {
+        width: 48%;
+        height: 350px;
+    }
+    .brand-logo a ,.footer-logo a{
+        width: 170px;
+    }
+    .hotel-price h3 {
+        font-size: 23px;
+    }
+    .hotel-featured-text {
+        font-size: 16px;
+    }
+    .pages-btn {
+        padding: 15px 12px;
+        font-weight: 600;
+        font-size: 15px;
+    }
+    .blog-title h3 {
+        font-size: 18px;
+    }
+    .blog-title {
+        padding: 20px 10px;
+        min-height: 80px;
+        place-content: center;
+    }
+}
+
+
+
+
+@media screen and (max-width:767px) {
+    .brand-logo a ,.footer-logo a{
+        width: 150px;
+    }
+    .banner-content-wrapper h3 {
+        margin: 0 auto;
+        max-width: 300px;
+        line-height: 1.5;
+    }
+
+    .banner {
+        height: 500px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .pages-link-cards a h3 {
+        font-size: 16px;
+    }
+
+    .py-10 {
+        padding: 50px 0;
+    }
+
+    .newsletter-wrapper h3 {
+        font-size: 19px;
+    }
+
+    .newsletter-input {
+        font-size: 15px;
+        padding: 12px 25px;
+        border-radius: 25px 0 0 25px;
+    }
+
+    .butn {
+        padding: 12px 15px;
+        font-size: 15px;
+        margin-top: 12px;
+        border-radius: 0 25px 25px 0;
+    }
+
+    .why-us-card {
+        width: 48%;
+        margin-bottom: 30px;
+        padding: 30px 20px;
+    }
+
+    .why-us-card:last-child {
+        margin: 0 auto;
+    }
+    .accordion-item-header {
+        font-size: 15px;
+    }
+    .accordion-item-header::after {
+        font-size: 1.5rem;
+    }
+    .accordion-item-body-content {
+        font-size: 15px;
+    }
+    .footer-logo {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .footer-navigation {
+        width: 60%;
+    }
+    .footer-social {
+        width: 40%;
+    }
+    .footer-items h3 {
+        font-size: 24px;
+    }
+    .footer .footer-items ul li a {
+        font-size: 16px;
+    }
+    .footer-copyright p {
+        font-size: 14px;
+    }
+    .hotel-about-image {
+        width: 100%;
+        height: 290px;
+    }
+    .hotel-about-info {
+        width: 100%;
+        padding: 20px 0;
+    }
+    .hotel-price h3 {
+        font-size: 24px;
+    }
+    .pages-btn {
+        font-weight: 600;
+    }
+    .blog-title h3 {
+        font-size: 18px;
+    }
+    .blog-page-card-image {
+        width: 100%;
+        height: 230px;
+    }
+    .blog-page-card-details {
+        width: 100%;
+        padding: 20px 0 0 0;
+    }
+    .blog-page-tips-groups h3 ,.blog-page-card-details h3{
+        font-size: 20px;
+    }
+    .footer-pages .banner-content-wrapper h1 {
+        font-size: 32px;
+        margin-top: 50px;
+    }
+    .footer-pages-wrap p {
+        font-size: 16px;
+    }
+    .footer-pages-wrap h3 {
+        font-size: 24px;
+    }
+    .footer-pages-wrap h4 {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .banner-content-wrapper h1 {
+        font-size: 45px;
+    }
+
+    .banner-content-wrapper h3 {
+        font-size: 20px;
+    }
+
+    .banner {
+        height: 450px;
+    }
+
+    .section-heading {
+        font-size: 26px;
+    }
+
+    .pages-link-cards {
+        height: 300px;
+        margin-bottom: 35px;
+    }
+
+    .pages-link-cards a h3 {
+        padding: 10px 5px;
+        border-radius: 0 10px;
+        width: 95%;
+        font-size: 15px;
+        min-height: 55px;
+        place-content: center;
+    }
+
+    .newsletter-wrapper h3 {
+        font-size: 17px;
+    }
+
+    .newsletter-input {
+        width: 80%;
+        border-radius: 25px;
+    }
+
+    .butn {
+        padding: 12px 25px;
+        border-radius: 25px;
+    }
+
+    .selected-hotels-content h3 {
+        font-size: 19px;
+        margin: 15px auto;
+        max-width: 280px;
+    }
+
+    .selected-hotels-cards {
+        height: 300px;
+    }
+
+    .selected-hotels-content span {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .why-us-card {
+        width: 100%;
+    }
+
+    .pb-5 {
+        padding-bottom: 40px;
+    }
+    .accordion-item-header {
+        font-size: 14px;
+    }
+    .footer-items h3 {
+        font-size: 22px;
+    }
+    .footer-copyright p {
+        font-size: 13px;
+    }
+    .hotel-about-image {
+        height: 240px;
+    }
+    .hotel-price h3 {
+        font-size: 22px;
+    }
+    .hotel-price p {
+        font-size: 15px;
+    }
+    .hotel-featured-text {
+        font-size: 15px;
+    }
+    .close-icon {
+        height: 17px;
+        width: 17px;
+    }
+    .blog-cards {
+        width: 47%;
+        height: 320px;
+    }
+    .blog-title h3 {
+        font-size: 16px;
+    }
+    .blog-page-cards {
+        padding: 20px;
+    }
+    .blog-page-tips-groups h3 ,.blog-page-card-details h3{
+        font-size: 19px;
+    }
+    .footer-pages .banner-content-wrapper h1 {
+        font-size: 28px;
+    }
+    .footer-pages-wrap p {
+        font-size: 15px;
+    }
+    .footer-pages-wrap h3 {
+        font-size: 22px;
+    }
+    .footer-pages-wrap h4 {
+        font-size: 17px;
+    }
+    
+}
+
+@media screen and (max-width:480px) {
+
+    .brand-logo a, .footer-logo a {
+        width: 140px;
+        height: 45px;
+    }
+
+    .banner-content-wrapper h1 {
+        font-size: 40px;
+    }
+
+    .banner-content-wrapper h3 {
+        font-size: 17px;
+        max-width: 280px;
+    }
+
+    .menu-icon {
+        width: 27px;
+    }
+
+    .banner {
+        height: 400px;
+    }
+
+    .pages-link-cards {
+        width: 100%;
+    }
+
+    .pages-link-cards:last-child {
+        margin-bottom: 0;
+    }
+
+    .newsletter-wrapper h3 {
+        font-size: 16px;
+    }
+
+    .pages-link-cards a h3 {
+        font-size: 16px;
+    }
+
+    .newsletter-input {
+        width: 90%;
+        padding: 11px 25px;
+    }
+
+    .section-heading {
+        font-size: 23px;
+    }
+
+
+
+    .selected-hotels-cards {
+        width: 100%;
+        height: 250px;
+    }
+
+    .selected-hotels-cards:last-child {
+        margin-bottom: 0;
+    }
+
+    .selected-hotels-content h3 {
+        font-size: 20px;
+        max-width: 220px;
+    }
+
+    .selected-hotels-content span {
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+
+    .why-us-card:last-child {
+        margin-bottom: 0px;
+    }
+
+    .why-us-card h3 {
+        font-size: 20px;
+    }
+    .accordion-item-header {
+        font-size: 13px;
+    }
+    .footer-items {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .footer-items:last-child {
+        margin-bottom: 0px;
+    }
+
+    .footer-items h3 {
+        font-size: 22px;
+    }
+
+    .footer .footer-items ul li a {
+        font-size: 15px;
+    }
+
+    .social-ikons {
+        height: 40px;
+        width: 40px;
+    }
+
+    .footer-ikons {
+        height: 16px;
+        width: 16px;
+    }
+    .accordion-item-body-content {
+        font-size: 14px;
+    }
+    .footer-disclaimer p {
+        font-size: 14px;
+    }
+    .footer-copyright p {
+        font-size: 12px;
+    }
+    .subpages-banner .banner-content-wrapper h1 {
+        font-size: 27px;
+    }
+    .subpages-banner  .banner-content-wrapper h3 {
+        font-size: 16px;
+        max-width: 280px;
+    }
+    .hotel-about-image {
+        height: 180px;
+    }
+    .hotel-price h3 {
+        font-size: 20px;
+    }
+    .hotel-price p {
+        font-size: 14px;
+    }
+
+    .hotel-about-info p {
+        font-size: 14px;
+    }
+    .pages-btn {
+        padding: 15px 15px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+    .blog-cards {
+        width: 100%;
+        height: 310px;
+        margin-bottom: 35px;
+    }
+    .blog-cards:last-child {
+        margin-bottom: 0px;
+    }
+    .blog-title {
+        min-height: 50px;
+    }
+    .blog-page-card-image {
+        height: 180px;
+    }
+    .blog-page-cards {
+        padding: 20px;
+    }
+    .blog-page-card-details p ,.blog-page-tips-groups p{
+        font-size: 14px;
+    }
+    .blog-page-tips-groups h3 ,.blog-page-card-details h3{
+        font-size: 18px;
+    }
+    .footer-pages {
+        height: 320px;
+    }
+    .footer-pages .banner-content-wrapper h1 {
+        font-size: 25px;
+    }
+    .footer-pages-wrap h3 {
+        font-size: 20px;
+    }
+    .footer-pages-wrap h4 {
+        font-size: 16px;
+    }
+}

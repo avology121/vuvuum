@@ -1,0 +1,1241 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+/* Global CSS Start */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    padding: 0;
+    margin: 0;
+    word-break: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Jost", sans-serif;
+    margin: 0;
+    line-height: 1;
+}
+
+
+
+p {
+    line-height: 1.3;
+    padding: 0;
+    margin: 0;
+    font-family: "Lato", sans-serif;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    line-height: 1.2;
+    margin-bottom: 3px;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    font-family: "Lato", sans-serif;
+}
+
+button,
+input[type=text],
+input[type=submit],
+input[type=password],
+textarea,
+input[type=email] {
+    font-family: "Lato", sans-serif;
+}
+
+input {
+    font-family: "Lato", sans-serif;
+}
+
+img {
+    max-width: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.py-3 {
+    padding: 30px 0;
+}
+
+.pb-3 {
+    padding-bottom: 30px;
+}
+
+.pb-2 {
+    padding-bottom: 20px;
+}
+
+.py-5 {
+    padding: 50px 0;
+}
+
+.py-7 {
+    padding: 70px 0;
+}
+
+.pt-7 {
+    padding-top: 70px;
+}
+
+.pb-7 {
+    padding-bottom: 70px;
+}
+
+.py-10 {
+    padding: 100px 0;
+}
+
+.pb-10 {
+    padding-bottom: 100px;
+}
+
+.pt-10 {
+    padding-top: 100px;
+}
+
+.pb-5 {
+    padding-bottom: 50px;
+}
+
+.pt-5 {
+    padding-top: 50px;
+}
+
+.pt-4 {
+    padding-top: 40px;
+}
+
+.pb-4 {
+    padding-bottom: 40px;
+}
+
+.py-4 {
+    padding: 40px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mb-4 {
+    margin-bottom: 35px;
+}
+
+.inline-flex {
+    display: inline-flex;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.m-0-auto {
+    margin: 0 auto
+}
+
+.bg-center {
+    background-position: center;
+}
+
+.bg-cover {
+    background-size: cover;
+}
+
+.bg-contain {
+    background-size: contain;
+}
+
+.bg-no-repeat {
+    background-repeat: no-repeat;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+.bg-0-0{
+    background-position: 0% 0%;
+}
+
+/* Global CSS End */
+
+/* Section Heading CSS Start */
+.section-heading {
+    color: #383b4e;
+    font-size: 40px;
+}
+
+span.yellow {
+    color: #EBA744;
+}
+
+/* Section Heading CSS End */
+
+/*Header CSS Start */
+.brand-logo a {
+    text-align: center;
+    height: 60px;
+    width: 180px;
+    vertical-align: middle;
+    display: inline-block;
+    background-image: url(../images/logo.svg);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 9999;
+    transition: all 0.3s ease-in-out;
+    border-radius: 0 0 10px 10px;
+    background-color: #d4defd;
+}
+
+.navigation-menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navigation-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.navigation-menu ul li a {
+    padding: 10px;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    line-height: 1;
+    position: relative;
+    color: #383A4E;
+}
+
+.navigation-menu ul li a:hover {
+    color: #EBA744;
+}
+
+.navigation-menu ul li a.active {
+    color: #EBA744;
+}
+
+.navigation-menu ul li a.active::after {
+    transform: scaleX(1);
+    background: #EBA744;
+    transform-origin: center;
+}
+
+.navigation-menu ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    border-radius: 5px;
+    height: 1.5px;
+    bottom: 0;
+    left: 0;
+    background: #EBA744;
+    transform-origin: center;
+    transition: all 0.3s ease-out;
+}
+
+.navigation-menu ul li a:hover::after {
+    transform: scaleX(1);
+}
+
+.close-icon {
+    display: none;
+    background-image: url("../images/close.png");
+
+}
+
+.menu-icon {
+    display: none;
+    color: #EBA744;
+    width: 30px;
+    text-align: right;
+    cursor: pointer;
+    margin: auto 0;
+    font-size: 25px;
+    z-index: 60;
+    background-image: url("../images/menu.png");
+    height: 30px;
+}
+
+/* Header CSS End */
+
+
+/* Banner Section CSS Start */
+.banner {
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    border-bottom-left-radius: 50% 10%;
+    border-bottom-right-radius: 50% 10%;
+}
+
+.home {
+    background-image: url("../images/home-banner-image.jpg");
+}
+
+.banner-content-wrapper h1 {
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.banner-content-wrapper h3 {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* Banner Section CSS End */
+
+/* Pages Intro Section CSS Start */
+.pages-intro-wrap {
+    max-width: 1000px;
+}
+
+.pages-intro-wrap p {
+    color: #383b4e;
+}
+
+/* Pages Intro Section CSS End */
+
+/* Pages Link Cards CSS Start */
+.pages-link-cards {
+    height: 400px;
+    width: 23%;
+    border-radius: 20px 0;
+    padding: 20px 0;
+    background-color: rgba(0 0 0/40%);
+    background-blend-mode: multiply;
+    transition: 0.4s all ease-in-out;
+    box-shadow: rgb(0, 0, 0) 0px 5px 15px;
+}
+
+.pages-link-cards:hover {
+    transform: translateY(-5px);
+    box-shadow: #EBA744 0px 5px 15px;
+}
+
+.home-link-seaside {
+    background-image: url("../images/seaside-banner-image.jpg");
+}
+
+.home-link-casino {
+    background-image: url("../images/casino-banner-image.jpg");
+}
+
+.home-link-city {
+    background-image: url("../images/city-hotels-banner-image.jpg");
+}
+
+.home-link-spa {
+    background-image: url("../images/spa-banner-image.jpg");
+}
+
+.pages-link-cards a h3 {
+    color: #000;
+    background-color: #ccecf7;
+    padding: 20px 5px;
+    border-radius: 0 10px;
+    width: 90%;
+    border: 3px solid #EBA744;
+}
+
+/* Pages Link Cards CSS End*/
+
+/* Newsletter CSS Start */
+.newsletter-section {
+    background-image: url(../images/newsletter-bg.jpg);
+    background-color: rgba(0 0 0/70%);
+    background-blend-mode: multiply;
+}
+
+.newsletter-wrapper {
+    text-align: center;
+    padding: 30px 0;
+    background-color: transparent;
+    backdrop-filter: blur(2px);
+    border-radius: 20px;
+}
+
+.newsletter-wrapper h3 {
+    padding: 0 10px;
+    font-size: 20px;
+    max-width: 1000px;
+    margin: 0px auto 20px auto;
+    line-height: normal;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.newsletter-input-wrapper {
+    padding-top: 20px;
+    margin: 0 auto;
+}
+
+.newsletter-input {
+    width: 40%;
+    display: inline-block;
+    font-size: 16px;
+    padding: 13px 25px;
+    outline: none;
+    border: 1px solid #fff;
+    line-height: 20px;
+    border-radius: 25px 0 0 25px;
+    font-weight: 600;
+    color: #383b4e;
+}
+
+.butn {
+    display: inline-block;
+    padding: 13px 25px;
+    font-size: 16px;
+    color: #000;
+    outline: none;
+    margin-left: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: 0.3s all ease-in-out;
+    line-height: 20px;
+    border-radius: 0 25px 25px 0;
+    position: relative;
+    background-color: #32dd82;
+}
+
+.butn:hover {
+    box-shadow: #fff 0px 5px 10px;
+}
+
+/* Newsletter CSS End */
+
+.selected-hotels-cards {
+    width: 49%;
+    background: #000;
+    margin-bottom: 30px;
+    height: 400px;
+    border-radius: 15px;
+    background-color: rgba(0 0 0/40%);
+    background-blend-mode: multiply;
+    box-shadow: rgb(38, 57, 77) 0px 12px 15px -10px;
+}
+
+.selected-1 {
+    background-image: url("../images/seaside-card4.jpg");
+}
+
+.selected-2 {
+    background-image: url("../images/casino-card2.jpg");
+}
+
+.selected-3 {
+    background-image: url("../images/city-card4.jpg");
+}
+
+.selected-4 {
+    background-image: url("../images/spa-card6.jpg");
+}
+
+.selected-hotels-content {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.5s all ease-in-out;
+}
+
+.selected-hotels-cards:hover .selected-hotels-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.selected-hotels-content h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.selected-hotels-content span {
+    color: #000;
+    background-color: #32dd82;
+    padding: 15px 30px;
+    width: auto;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: 0.4s all ease-in-out;
+}
+
+.selected-hotels-content span:hover {
+    box-shadow: #fff 0px 5px 10px;
+    transform: translateY(-2px);
+}
+
+
+/* Why Us cards CSS Start*/
+.why-us-card {
+    width: 32%;
+    padding: 50px 20px;
+    border-radius: 20px 0;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.why-us-card1 {
+    background-color: #d4eef6;
+}
+
+.why-us-card2 {
+    background-color: #f7e6cc;
+}
+
+.why-us-card3 {
+    background-color: #d4defd;
+}
+
+
+.why-us-card h3 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+/* Why Us cards CSS End*/
+
+/* Accordion CSS Start */
+
+.accordion {
+    width: 100%;
+    margin: 1.5rem auto;
+}
+
+.accordion-item {
+    background-color: #f2b864;
+    color: #111;
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.25);
+}
+
+
+
+.accordion-item-header {
+    padding: 0.5rem 3rem 0.5rem 1rem;
+    min-height: 3.5rem;
+    line-height: 1.25rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.accordion-item-header::after {
+    content: "\002B";
+    font-size: 2rem;
+    position: absolute;
+    right: 1rem;
+}
+
+.accordion-item-header.active::after {
+    content: "\2212";
+}
+
+.accordion-item-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+}
+
+.accordion-item-body-content {
+    padding: 1rem;
+    line-height: 1.5rem;
+    border-top: 1px solid;
+    border-image: linear-gradient(to right, transparent, #34495e, transparent) 1;
+    background: #fff;
+} 
+
+
+/* Accordion CSS End */
+
+
+/* Footer CSS Start */
+.footer {
+    background-color: #d4defd;
+}
+
+.footer-wrap {
+    align-items: flex-start;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+.footer-logo a {
+    height: 75px;
+    display: inline-block;
+    width: 180px;
+    background-image: url(../images/logo.svg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.footer-items {
+    width: 30%;
+}
+
+.footer-items h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #383b4e;
+    text-align: left;
+}
+
+.footer-items ul li a {
+    padding: 3px 0;
+}
+
+.footer .footer-items ul li a {
+    transition: 0.6s all ease;
+    font-size: 17px;
+    position: relative;
+    color: #000;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.footer .footer-items ul li a:after {
+    display: block;
+    content: '';
+    border-bottom: solid 2px #eba744;
+    transition: all 300ms ease-in-out;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    width: 0%;
+}
+
+.footer .footer-items ul li a:hover {
+    transform: translateX(-2px);
+    color: #EBA744;
+}
+
+.social-icon {
+    min-width: 20px;
+    margin-right: 6px;
+}
+
+.footer-items ul li a:hover:after {
+    width: 100%;
+}
+
+.ssl-container {
+    background-image: url("../images/ssl.png");
+    width: 200px;
+    height: 45px;
+}
+
+
+.footer-copyright {
+    padding: 15px 0;
+    text-align: center;
+    margin: auto 0;
+}
+
+.footer-copyright p {
+    color: #111;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-disclaimer {
+    border-bottom: 5px double #EBA744;
+    border-top: 5px double #EBA744;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #000;
+}
+
+.footer-disclaimer h3 {
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.footer-disclaimer p {
+    font-weight: 300;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.footer-ikons {
+    height: 20px;
+    width: 20px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.footer-fb {
+    background-image: url("../images/facebook.png");
+}
+
+.footer-insta {
+    background-image: url("../images/instagram.png");
+}
+
+.footer-twitter {
+    background-image: url("../images/twitter.png");
+}
+
+/* Footer CSS Start */
+
+/* Social Icons CSS Start */
+.social-icons {
+    justify-content: flex-start;
+    margin: 10px auto;
+    transition: 0.3s all ease-in-out;
+}
+
+.social-ikons {
+    height: 45px;
+    width: 45px;
+    background-color: #eba744;
+    margin-right: 7px;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s all ease-in-out;
+}
+
+.social-icons a {
+    place-content: center;
+}
+
+.social-ikons img {
+    height: 100%;
+    width: 100%;
+    vertical-align: middle;
+}
+
+
+.social-ikons:hover {
+    transform: translateY(-2px);
+    box-shadow: #fff 0px 4px 8px;
+}
+
+.social-icons .fb:hover {
+    background-color: #116af9;
+}
+
+.social-icons .twitter:hover {
+    background-color: #000000;
+}
+
+.social-icons .insta:hover {
+    background-color: #da1090;
+}
+
+/* Social Icons CSS End */
+
+/* Hotel Pages CSS Start */
+.subpages-banner {
+    height: 600px;
+}
+
+.seaside {
+    background-image: url(../images/seaside-banner-image.jpg);
+}
+
+.casino {
+    background-image: url(../images/casino-banner-image.jpg
+);
+}
+
+.city {
+    background-image: url("../images/city-hotels-banner-image.jpg");
+}
+.spa {
+    background-image: url("../images/spa-banner-image.jpg");
+}
+
+
+.hotel-cards {
+    padding: 20px;
+    border-radius: 0 20px;
+    margin-bottom: 30px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.hotel-cards:nth-child(odd) {
+    background-color: #d4defd;
+}
+
+.hotel-cards:nth-child(even) {
+    background-color: #f7e6cc;
+}
+
+.hotel-cards:last-child {
+    margin-bottom: 0;
+}
+
+.subpage-exp-content {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.5s ease;
+}
+
+.subpage-exp-content p {
+    padding: 10px 0;
+}
+
+.hotel-about-image {
+    
+    width: 40%;
+    height: auto;
+}
+.seaside1{
+    background-image: url(../images/seaside-card1.jpg);
+}
+.seaside2{
+    background-image: url(../images/seaside-card2.jpg);
+}
+.seaside3{
+    background-image: url(../images/seaside-card3.jpg);
+}
+.seaside4{
+    background-image: url(../images/seaside-card4.jpg);
+}
+.seaside5{
+    background-image: url(../images/seaside-card5.jpg);
+}
+.seaside6{
+    background-image: url(../images/seaside-card6.jpg);
+}
+.seaside7{
+    background-image: url(../images/seaside-card7.jpg);
+}
+.seaside8{
+    background-image: url(../images/seaside-card8.jpg);
+}
+.casino1{
+    background-image: url(../images/casino-card1.jpg);
+}
+.casino2{
+    background-image: url(../images/casino-card2.jpg);
+}
+.casino3{
+    background-image: url(../images/casino-card3.jpg);
+}
+.casino4{
+    background-image: url(../images/casino-card4.jpg);
+}
+.casino5{
+    background-image: url(../images/casino-card5.jpg);
+}
+.casino6{
+    background-image: url(../images/casino-card6.jpg);
+}
+.city1{
+    background-image: url(../images/city-card1.jpg);
+}
+.city2{
+    background-image: url(../images/city-card2.jpg);
+}
+.city3{
+    background-image: url(../images/city-card3.jpg);
+}
+.city4{
+    background-image: url(../images/city-card4.jpg);
+}
+.city5{
+    background-image: url(../images/city-card5.jpg);
+}
+.city6{
+    background-image: url(../images/city-card6.jpg);
+}
+.city7{
+    background-image: url(../images/city-card7.jpg);
+}
+.spa1{
+    background-image: url(../images/spa-card1.jpg);
+}
+.spa2{
+    background-image: url(../images/spa-card2.jpg);
+}
+.spa3{
+    background-image: url(../images/spa-card3.jpg);
+}
+.spa4{
+    background-image: url(../images/spa-card4.jpg);
+}
+.spa5{
+    background-image: url(../images/spa-card5.jpg);
+}
+.spa6{
+    background-image: url(../images/spa-card6.jpg);
+}
+.spa7{
+    background-image: url(../images/spa-card7.jpg);
+}
+.spa8{
+    background-image: url(../images/spa-card8.jpg);
+}
+
+
+.hotel-about-info {
+    width: 60%;
+    padding: 20px;
+}
+
+
+.hotel-price {
+    padding: 15px 0;
+}
+
+.hotel-price h3 {
+    color: #403f3f;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.hotel-featured-text {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.hotel-price p {
+    background: #fff;
+    display: inline-block;
+    padding: 10px;
+}
+
+.hotel-about-info p {
+    margin-bottom: 10px;
+}
+
+
+.hotel-features ul li {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+
+.pages-btn-wrap {
+    gap: 10px;
+}
+
+.pages-btn {
+    display: inline-block;
+    padding: 15px 20px;
+    width: auto;
+    border-radius: 0 20px;
+    color: #000;
+    background-color: #32dd82;
+    transition: 0.3s all ease-in-out;
+    text-align: center;
+    font-weight: 600;
+}
+
+.pages-btn:hover {
+    box-shadow: #000 0px 3px 8px;
+    transform: translateY(-3px);
+}
+
+.blog-cards {
+    width: 48%;
+    background: #000;
+    height: 350px;
+   
+    border-radius: 20px 0;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: 0.4s all ease-in-out;
+}
+.blog-card1{
+    background-image: url(../images/blog-card1-image.jpg);
+}
+.blog-card2{
+    background-image: url(../images/blog-card2-image.jpg);
+}
+.blog-card3{
+    background-image: url(../images/blog-card3-image.jpg);
+}
+.blog-card4{
+    background-image: url(../images/blog-card4-image.jpg);
+}
+
+.blog-cards:hover {
+    box-shadow: #EBA744 0px 5px 15px;
+    transform: translateY(-2px);
+}
+.blog-title {
+    background: #d4defd;
+    padding: 20px 0;
+}
+
+.blog-title h3 {    
+    color: #000;
+}
+
+/* Hotel Pages CSS End */
+
+/* Blogs CSS Start */
+.blog {
+    height: 600px;
+    border-radius: 0 0 20px 20px;
+}
+
+.blog1 {
+    background-image: url(../images/blog1-banner-image.jpg);
+}
+
+.blog2 {
+    background-image: url(../images/blog2-banner-image.jpg);
+}
+
+.blog3 {
+    background-image: url(../images/blog3-banner-image.jpg);
+}
+
+.blog4 {
+    background-image: url(../images/blog4-banner-image.jpg);
+}
+
+.blog-page-cards {
+    padding: 30px 20px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    background-color: #f2dab8;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.blog-page-cards:nth-child(even) {
+    flex-direction: row-reverse;
+    background-color: #d4defd;
+}
+
+
+.blog-page-card-image {
+    width: 40%;   
+    height: 250px;
+}
+.blog1-image1{
+    background-image: url(../images/blog1-image1.jpg);
+}
+.blog1-image2{
+    background-image: url(../images/blog1-image2.jpg);
+}
+.blog1-image3{
+    background-image: url(../images/blog1-image3.jpg);
+}
+.blog1-image4{
+    background-image: url(../images/blog1-image4.jpg);
+}
+.blog2-image1{
+    background-image: url(../images/blog2-image1.jpg);
+}
+.blog2-image2{
+    background-image: url(../images/blog2-image2.jpg);
+}
+.blog2-image3{
+    background-image: url(../images/blog2-image3.jpg);
+}
+.blog2-image4{
+    background-image: url(../images/blog2-image4.jpeg);
+}
+.blog2-image5{
+    background-image: url(../images/blog2-image5.jpg);
+}
+.blog3-image1{
+    background-image: url(../images/blog3-image1.jpg);
+}
+.blog3-image2{
+    background-image: url(../images/blog3-image2.jpg);
+}
+.blog3-image3{
+    background-image: url(../images/blog3-image3.jpg);
+}
+.blog3-image4{
+    background-image: url(../images/blog3-image4.jpg);
+}
+.blog4-image1{
+    background-image: url(../images/blog4-image1.jpg);
+}
+.blog4-image2{
+    background-image: url(../images/blog4-image2.jpg);
+}
+.blog4-image3{
+    background-image: url(../images/blog4-image3.jpg);
+}
+
+.blog-page-card-details {
+    width: 60%;
+    padding: 20px;
+}
+
+.tips-text-intro {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.blog-page-tips-groups {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 0 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: #f2dab8;
+}
+
+.blog-page-tips-groups h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.blog-page-card-details h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Blogs CSS End*/
+
+/* Footer Pages CSS Start */
+.personal-data{
+    background-image: url(../images/personal-banner-image.png);
+}
+.privacy-policy{
+    background-image: url(../images/privacy-banner-image.jpg);
+}
+.return-policy{
+    background-image: url(../images/returb-banner-image.jpg); 
+}
+.terms{
+    background-image: url(../images/terms-banner-image.jpg); 
+}
+
+.footer-pages{
+    height: 500px;
+}
+
+.footer-pages-wrap p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.footer-pages-wrap {
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 0 20px;
+    background-color: #d4defd;
+}
+.footer-pages-content-section {
+    background-color: #b6b6b6;
+}
+.footer-pages-wrap h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.footer-pages-wrap h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.footer-pages-wrap p {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+.footer-pages-wrap p a {
+font-weight:600 ;
+color: #EBA744;
+transition: 0.3s all ease-in-out;
+}
+.footer-pages-wrap p a:hover{
+    transform: translateX(3px);
+}
+.footer-pages-wrap ul{
+    margin: 15px 0;
+    list-style-type: disc;
+    margin-left: 16px;
+}
+.footer-pages-wrap ul.circle-ul{
+    list-style-type: circle;
+    margin-left: 25px;
+}
+
+/* Footer Pages CSS End*/
+
+/* AOS Overflow CSS Start */
+.selected-hotels-section{
+    overflow: hidden;
+}
+/* AOS Overflow CSS End */
